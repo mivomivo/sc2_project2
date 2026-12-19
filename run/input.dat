@@ -1,1 +1,11 @@
 ## inputs ## 
+
+B=0.415
+E=6.650e6
+m=2.3250198e-26
+q=3
+
+## Input values after '=', without spaces! ##
+## EM-magnitudes and mass to be inputted as reals ({T},{V/m},{kg}) ##
+## Charge is assigned as an integer (of elementary charge e {C}) ## 
+## The default values are the radiocarbon 14C(3+) mass and charge and optimal field values for it's detection ##
